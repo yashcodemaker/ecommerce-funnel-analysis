@@ -1,0 +1,6 @@
+payment_method,checkouts,purchases,checkout_dropoff_pct
+NetBanking,73,40,45.21
+COD,212,146,31.13
+Credit Card,316,220,30.38
+Debit Card,172,126,26.74
+UPI,707,538,23.9
